@@ -21,10 +21,8 @@ h1 {
   line-height: 50px;
 }
 
-p {
-  font-family: "Sour Gummy";
-}
-
+p,
+li,
 .body-font {
   font-family: "Sour Gummy";
 }
