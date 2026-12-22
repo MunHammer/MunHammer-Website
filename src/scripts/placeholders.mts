@@ -24,8 +24,8 @@ export async function replacePlaceholders(): Promise<boolean> {
   // The footer
   const FOOTER = doc.querySelector("footer");
   if (!FOOTER) return false;
-  const body = document.querySelector("body");
-  body?.insertAdjacentHTML("beforeend", FOOTER.outerHTML);
+  const content = document.querySelector("#container");
+  content?.insertAdjacentHTML("afterend", FOOTER.outerHTML);
   return true;
 }
 

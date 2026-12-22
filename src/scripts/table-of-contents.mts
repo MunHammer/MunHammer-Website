@@ -60,7 +60,7 @@ export function generateTableOfContents() {
 export function addTableOfContentsToHTML(contentElements: TableOfContents[]) {
   const content = document.querySelector("#content");
   content?.insertAdjacentHTML(
-    "afterbegin",
+    "beforebegin",
     '<div id="tableOfContents"><h2>Table Of Contents</h2><nav></nav></div>',
   );
   const contents = document.querySelector("#tableOfContents nav");

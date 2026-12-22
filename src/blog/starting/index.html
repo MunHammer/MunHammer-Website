@@ -26,41 +26,43 @@ You should have received a copy of the GNU General Public License along with Mun
 		<header id="header">
 			<h1>Starting a Blog</h1>
 		</header>
-		<div id="content">
-			<main>
-				<sub>Written by 2026-08-16</sub>
-				<h2 id="deciding">Deciding</h2>
-				<ol>
-					<li>I realized that a lot of my search results were from blogs (I use <a href="https://ecosia.org">Ecosia</a>),
-						and a fair chunk of my reddit feed was blogs.</li>
-					<li>These reddit feed blogs were mostly announcements, which I could probably do the same when I have something
-						to showcase.</li>
-					<li>I started researching blogs, and saw that I can make money off of them (actually all websites, not just
-						blogs).</li>
-					<li>I decided to not make a blog, because a blog article said that they were a fair amount of work.</li>
-					<li>Some time passed</li>
-					<li>I felt like making a blog, and asked my friends, they didn't really care, and I realised I'm basically just
-						looking for a reason at that point</li>
-					<li>I made a blog</li>
-				</ol>
-				<h2 id="creation">Creating a blog</h2>
-				<p>when creating this blog, I just used my pre-existing website, added some simple TypeScript, HTML, and CSS, and
-					voila! A blog!</p>
-				<p>The Typescript is pretty simple as well. Basically, I just have my <a href="/blog/">blog page</a>
-					have <a href="https://github.com/MunHammer/MunHammer-Website/blob/main/src/scripts/blog.mts">an extra script</a>
-					in
-					it, which just reads <a href="/blog/list.txt">a file</a>
-					that tells it the title of the article, where to link
-					to, and a simple blurb. I then have an html file that that file links to, where I the write the article in.</p>
-				<h3 id="website">How this website works</h3>
-				<p>
-					<sub>At this point, I'm just padding the post length, as I've already explained this before in my about
-						page</sub><br>
-					This website uses HTML, CSS, and TypeScript, some quintessential technologies of the world wide web. It stores the HTML in <code>src/page/index.html</code>
-					files, all of the CSS is in the <code>src/styles.css</code>
-					file, and the produced JavaScript files are placed in the same directory as the TypeScript; <code>src/scripts/</code>. The TypeScript is compiled with GitHub actions, just before the website is deployed to GitHub pages.
-				</p>
-			</main>
+		<div id="container">
+			<div id="content">
+				<main>
+					<sub>Written by 2026-08-16</sub>
+					<h2 id="deciding">Deciding</h2>
+					<ol>
+						<li>I realized that a lot of my search results were from blogs (I use <a href="https://ecosia.org">Ecosia</a>),
+							and a fair chunk of my reddit feed was blogs.</li>
+						<li>These reddit feed blogs were mostly announcements, which I could probably do the same when I have something
+							to showcase.</li>
+						<li>I started researching blogs, and saw that I can make money off of them (actually all websites, not just
+							blogs).</li>
+						<li>I decided to not make a blog, because a blog article said that they were a fair amount of work.</li>
+						<li>Some time passed</li>
+						<li>I felt like making a blog, and asked my friends, they didn't really care, and I realised I'm basically just
+							looking for a reason at that point</li>
+						<li>I made a blog</li>
+					</ol>
+					<h2 id="creation">Creating a blog</h2>
+					<p>when creating this blog, I just used my pre-existing website, added some simple TypeScript, HTML, and CSS, and
+						voila! A blog!</p>
+					<p>The Typescript is pretty simple as well. Basically, I just have my <a href="/blog/">blog page</a>
+						have <a href="https://github.com/MunHammer/MunHammer-Website/blob/main/src/scripts/blog.mts">an extra script</a>
+						in
+						it, which just reads <a href="/blog/list.txt">a file</a>
+						that tells it the title of the article, where to link
+						to, and a simple blurb. I then have an html file that that file links to, where I the write the article in.</p>
+					<h3 id="website">How this website works</h3>
+					<p>
+						<sub>At this point, I'm just padding the post length, as I've already explained this before in my about
+							page</sub><br>
+						This website uses HTML, CSS, and TypeScript, some quintessential technologies of the world wide web. It stores the HTML in <code>src/page/index.html</code>
+						files, all of the CSS is in the <code>src/styles.css</code>
+						file, and the produced JavaScript files are placed in the same directory as the TypeScript; <code>src/scripts/</code>. The TypeScript is compiled with GitHub actions, just before the website is deployed to GitHub pages.
+					</p>
+				</main>
+			</div>
 		</div>
 	</body>
 </html>
