@@ -28,4 +28,4 @@ jobs:
           node-version: "latest"
       - run: npm ci
       - name: Lint typescript
-        run: tsc
+        run: npx tsc
