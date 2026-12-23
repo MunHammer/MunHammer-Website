@@ -38,7 +38,7 @@ async function getPages() {
     );
 }
 function generatePages(pages: Pair[]) {
-  let html = '<div id="posts">';
+  let html = "<div id=posts>";
   pages.forEach((page) => {
     html += page.toHTML();
     console.log(page.toHTML());

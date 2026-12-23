@@ -61,7 +61,7 @@ export function addTableOfContentsToHTML(contentElements: TableOfContents[]) {
   const content = document.querySelector("#content");
   content?.insertAdjacentHTML(
     "beforebegin",
-    '<div id="tableOfContents"><h2>Table Of Contents</h2><nav></nav></div>',
+    '<div id="table-of-contents"><h2>Table Of Contents</h2><nav></nav></div>',
   );
   const contents = document.querySelector("#tableOfContents nav");
   contentElements.forEach((baseHeading) => {
