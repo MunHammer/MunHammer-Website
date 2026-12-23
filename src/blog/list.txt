@@ -1,1 +1,1 @@
-Starting a blog,/blog/starting/,About how and why I've started a blog,2026-08-16
+starting_a_blog,/blog/starting/,About how and why I've started a blog,2026-08-16

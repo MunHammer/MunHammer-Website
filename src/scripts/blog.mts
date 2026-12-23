@@ -7,6 +7,11 @@ MunHammer's website is distributed in the hope that it will be useful, but WITHO
 
 You should have received a copy of the GNU General Public License along with MunHammer's website. If not, see <https://www.gnu.org/licenses/>.
 */
+function to_title_case(s: String) {
+  return s
+    .replace(/^[_]*(.)/, (_, c) => c.toUpperCase()) // Initial char (after _)
+    .replace(/[_]+(.)/g, (_, c) => " " + c.toUpperCase()); // First char after each _
+}
 class Pair {
   title: String;
   path: String;
@@ -19,7 +24,7 @@ class Pair {
     this.date = date;
   }
   toHTML() {
-    return `<a href="${this.path}" id="${this.title}"><div class="post"><h2>${this.title}</h2><sub>${this.date}</sub><p>${this.blurb}</p></div><a>`;
+    return `<a href="${this.path}" id="${this.title}"><div class="post"><h2>${to_title_case(this.title)}</h2><sub>${this.date}</sub><p>${this.blurb}</p></div><a>`;
   }
 }
 async function getPages() {
