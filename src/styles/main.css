@@ -1,0 +1,154 @@
+/*
+This file is part of MunHammer's website.
+
+MunHammer's website is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+
+MunHammer's website is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License along with MunHammer's website. If not, see <https://www.gnu.org/licenses/>.
+*/
+@import "colours.css";
+
+/* Defaults */
+:root {
+  line-height: 1.7em;
+  font-family: "Sour Gummy";
+}
+
+/* Generic elements */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+header {
+  font-family:
+    Avenir, Montserrat, Corbel, "URW Gothic", source-sans-pro, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  line-height: 50px;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Containers */
+header {
+  padding: 1em 2em 0;
+  margin: 0;
+  line-height: 1.2em;
+  font-weight: bold;
+
+  & a {
+    margin: 5% 5em 5% 0;
+    font-size: 1.4em;
+  }
+}
+
+main {
+  padding: 0 0 5em 9em;
+  margin-top: 5em;
+  width: 40em;
+  font-size: 1.03em;
+
+  & h2,
+  & h3 {
+    display: flex;
+
+    & .section,
+    & .section {
+      display: none;
+      padding: 0 1em;
+    }
+  }
+
+  & h2:hover .section,
+  & h3:hover .section {
+    display: block;
+  }
+}
+
+#content {
+  width: 80em;
+  overflow-y: auto;
+}
+
+#container {
+  height: 90vh;
+}
+
+#tableOfContents {
+  padding: 1em 0 0 3em;
+
+  & nav {
+    height: 60vh;
+    overflow-y: auto;
+  }
+
+  & h4 {
+    padding: 0 0 0 1.5em;
+  }
+
+  & h3 {
+    padding: 0 0 0 0.5em;
+  }
+}
+
+footer {
+  margin: 0;
+  padding: 1em;
+
+  & div {
+    margin: auto 3em auto 1em;
+  }
+
+  & ul {
+    list-style: none;
+    padding-left: 0;
+  }
+}
+
+/* Smaller screens */
+@media (max-width: 1000px) {
+  #tableOfContents {
+    display: none !important;
+  }
+
+  main {
+    padding: 2em;
+  }
+}
+
+/* Classes */
+
+.favicon {
+  height: 1em;
+  margin: 0;
+  padding: 0;
+}
+
+.flex {
+  display: flex;
+  flex-direction: row;
+}
+
+.no-pad-marg {
+  padding: 0;
+  margin: 0;
+}
+
+.post {
+  border-radius: 30px;
+  border-width: 7px;
+  border-style: solid;
+  margin-bottom: 50px;
+  padding: 10px;
+}
